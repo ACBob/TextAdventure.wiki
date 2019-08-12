@@ -1,5 +1,5 @@
 # spPlayer
-`spPlayer` is a class used for Single Player Players _(Note: Multiplayer IS NOT Planned.)_.
+`spPlayer` is a class used for Single Player Players [_(Note: Multiplayer IS NOT Planned.)_](https://github.com/ACBob/TextAdventure/commit/fe4c225648a572fba4380cd454ab84ce000ccdc6).
 
 ***
 
