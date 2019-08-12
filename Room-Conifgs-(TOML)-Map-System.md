@@ -59,6 +59,31 @@ Well, currently Type '4' doesn't exist, so when we try to move into that space:
     roomType = roomTypes[theMap[ry][rx]]
 KeyError: '4'
 ```
-**IMPORTANT: MIGHT CHANGE TO DEFAULT TO NULL.**
+**IMPORTANT: MAY DEFAULT TO NULL.**
 
 It crashes because it doesn't know what to do!
+
+## How to define the Rooms?
+You're going to have to modify `Configs/Rooms.toml`.
+
+The format of this config file is [TOML](https://github.com/toml-lang/toml).
+
+The room is defined like so:
+```toml
+[character]
+Name = 'Name'
+Directions = { N = true, E = true, S = true, W = true }
+Objects = [1] #Object Ids.
+Image = 'images/Image.png'
+Colour = ['255','128','128']
+```
+So, in our earlier example, we'd add
+```toml
+[4]
+Name = 'Room4'
+Directions = { N = true, E = true, S = true, W = true }
+Objects = []
+Image = 'images/Colors.png'
+Colour = ['255','255','128']
+```
+To the `Configs/Rooms.toml`.
