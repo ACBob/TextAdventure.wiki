@@ -40,9 +40,8 @@ e.g `FunctionThatNeedsPlayerName(player.getName())`
 ### `directionalMove(direction)`
 Moves the Player in the Specified Direction.
 
-**CURRENTLY NOT FUNCTIONAL.**
 
-**Expects direction direction.**
+**Expects str direction.**
 
 e.g `player.directionalMove(Directions.North)`
 
