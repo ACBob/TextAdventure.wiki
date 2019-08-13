@@ -9,19 +9,27 @@ This is where the magic happens.
 This class defines commands.
 
 ### How to Define a Command
-**IMPORTANT: Commands will most likely not run pure python forever.**
 
-Initialise the Command Class.
+**IMPORTANT: Don't have a back-end function with the same name as a command!**
+
+Initialise the Command Class, and define the Function.
 
 The Command Class has This structure,
 
-`Command(str name,str description,str python code,bool hasargs, str usage (not required))`
+`Command(str name,str description,bool hasargs, str usage (not required))`
 
 So to make a command Called `Test` that will print `"Hello, World!"`, we'd write,
 
-`Command('Test','Prints Hello World','print("Hello, World!")',False)`
+`Command('Test','Prints Hello World',False)`
 
-And to use it in-game,
+And if we try to run it now, we'll get an error because there is no `Test` function!
+
+So, we will have to define the function, above the definition of the `Magic` Global.
+
+```py
+def Test():
+    return 'Hello, World!'
+```
 
 ````
 : Test
